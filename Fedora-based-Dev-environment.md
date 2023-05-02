@@ -1,0 +1,1 @@
+Pardon the redirection to [Google Doc Version](https://docs.google.com/document/d/1VtqughXwD8N5IsGgafFAI63taKCTiHRrIVyo9kTSlns/edit#)
